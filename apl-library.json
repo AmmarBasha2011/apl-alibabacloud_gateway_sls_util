@@ -1,0 +1,20 @@
+{
+  "name": "alibabacloud_gateway_sls_util",
+  "package": "alibabacloud-gateway-sls-util",
+  "version": "1.0.0",
+  "title": "مكتبة alibabacloud_gateway_sls_util — مكتبة alibabacloud_gateway_sls_util للغة APL للغة APL",
+  "description": "مكتبة alibabacloud_gateway_sls_util للغة APL. كلمات عربية للغة APL تلف حزمة alibabacloud_gateway_sls_util.",
+  "entry": "alibabacloud_gateway_sls_util_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "alibabacloud-gateway-sls-util"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "alibabacloud_gateway_sls_util"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-alibabacloud_gateway_sls_util"
+}
